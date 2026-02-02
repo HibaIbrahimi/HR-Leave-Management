@@ -1,7 +1,7 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-VisualStudioVersion = 17.14.36811.4 d17.14
+VisualStudioVersion = 17.14.36811.4
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
 EndProject
@@ -19,6 +19,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HR.LeaveManagement.Domain",
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HR.LeaveManagement.Application", "HR.LeaveManagement.Application\HR.LeaveManagement.Application.csproj", "{3B4CB8A1-4529-4F7A-8B1D-A836E91C730F}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "infrastructure", "infrastructure\infrastructure.csproj", "{CF182504-327D-4345-8533-B6C2A2C068AE}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -33,6 +35,10 @@ Global
 		{3B4CB8A1-4529-4F7A-8B1D-A836E91C730F}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{3B4CB8A1-4529-4F7A-8B1D-A836E91C730F}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{3B4CB8A1-4529-4F7A-8B1D-A836E91C730F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CF182504-327D-4345-8533-B6C2A2C068AE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CF182504-327D-4345-8533-B6C2A2C068AE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CF182504-327D-4345-8533-B6C2A2C068AE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CF182504-327D-4345-8533-B6C2A2C068AE}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -44,6 +50,7 @@ Global
 		{09B561D1-3909-46B9-8086-B537A791070E} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
 		{AC28D591-679F-4B54-8E1C-2692B569058A} = {FAA8EEF4-734A-435F-93AC-A1A26D93F848}
 		{3B4CB8A1-4529-4F7A-8B1D-A836E91C730F} = {FAA8EEF4-734A-435F-93AC-A1A26D93F848}
+		{CF182504-327D-4345-8533-B6C2A2C068AE} = {09B561D1-3909-46B9-8086-B537A791070E}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {207FB437-76B9-43F6-9AA6-DF2EB7CE9CAD}
