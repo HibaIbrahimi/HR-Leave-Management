@@ -1,0 +1,51 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36811.4 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "test", "test", "{BB3FC60C-8BE8-4681-BD4A-A28EB8A5EF7C}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "UI", "UI", "{8B1A6169-61A0-4081-AD01-C4688BAAB56E}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Core", "Core", "{FAA8EEF4-734A-435F-93AC-A1A26D93F848}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "API", "API", "{49D3E7A3-EFC1-4AAA-893E-962E6429A5AA}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Infrastructure", "Infrastructure", "{09B561D1-3909-46B9-8086-B537A791070E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HR.LeaveManagement.Domain", "HR.LeaveManagement.Domain\HR.LeaveManagement.Domain.csproj", "{AC28D591-679F-4B54-8E1C-2692B569058A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HR.LeaveManagement.Application", "HR.LeaveManagement.Application\HR.LeaveManagement.Application.csproj", "{3B4CB8A1-4529-4F7A-8B1D-A836E91C730F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AC28D591-679F-4B54-8E1C-2692B569058A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AC28D591-679F-4B54-8E1C-2692B569058A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AC28D591-679F-4B54-8E1C-2692B569058A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AC28D591-679F-4B54-8E1C-2692B569058A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3B4CB8A1-4529-4F7A-8B1D-A836E91C730F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3B4CB8A1-4529-4F7A-8B1D-A836E91C730F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3B4CB8A1-4529-4F7A-8B1D-A836E91C730F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3B4CB8A1-4529-4F7A-8B1D-A836E91C730F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{8B1A6169-61A0-4081-AD01-C4688BAAB56E} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{FAA8EEF4-734A-435F-93AC-A1A26D93F848} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{49D3E7A3-EFC1-4AAA-893E-962E6429A5AA} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{09B561D1-3909-46B9-8086-B537A791070E} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{AC28D591-679F-4B54-8E1C-2692B569058A} = {FAA8EEF4-734A-435F-93AC-A1A26D93F848}
+		{3B4CB8A1-4529-4F7A-8B1D-A836E91C730F} = {FAA8EEF4-734A-435F-93AC-A1A26D93F848}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {207FB437-76B9-43F6-9AA6-DF2EB7CE9CAD}
+	EndGlobalSection
+EndGlobal
